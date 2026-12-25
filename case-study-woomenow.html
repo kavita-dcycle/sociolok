@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WooMeNow case study | Sociolok</title>
+  <meta name="description" content="A social media case study: turning local recommendations into booked tables for WooMeNow, a date-night guide in Tampa Bay.">
+  <link rel="icon" type="image/png" href="images/logo-red.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="case-study.css">
+</head>
+<body class="case">
+
+  <!-- Shared shape: the world mark from the Sociolok logo -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <clipPath id="globeClip"><circle r="75.5"/></clipPath>
+      <g id="globeShape" fill="currentColor">
+        <g clip-path="url(#globeClip)"><circle cy="-82" r="41"/><circle cy="82" r="41"/><circle cx="-82" r="41"/><circle cx="82" r="41"/></g>
+        <circle r="25"/>
+      </g>
+    </defs>
+  </svg>
+
+  <div class="cursor" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"><span>VIEW</span></div>
+
+  <!-- ================= NAV ================= -->
+  <header class="nav" id="nav">
+    <a href="./" class="nav__logo" aria-label="Sociolok home">
+      <img class="on-dark" src="images/logo-white.png" alt="Sociolok">
+      <img class="on-light" src="images/logo-red.png" alt="">
+    </a>
+    <nav class="nav__links">
+      <a href="./#services">Services</a>
+      <a href="./#process">How we work</a>
+      <a href="./#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="btn" data-magnetic>Let's talk <span class="arrow">→</span></a>
+    <button class="menu-toggle" aria-label="Open menu">
+      <svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 9h20M4 19h20"/></svg>
+    </button>
+  </header>
+
+  <main id="top">
+
+    <!-- ================= HERO ================= -->
+    <div class="m-wrap" id="caseWrap">
+      <section class="m-hero" id="hero">
+        <h1 aria-label="WooMeNow: date night, picked by locals" style="margin:0">
+          <span class="m-word a" aria-hidden="true"><span>date</span></span>
+          <span class="m-word b" aria-hidden="true"><span>night</span></span>
+        </h1>
+        <div class="m-card m-side" data-o="-2" style="z-index:1"><img src="images/woomenow/story-4.webp" alt=""></div><div class="m-card m-side" data-o="-1" style="z-index:2"><img src="images/woomenow/story-2.webp" alt=""></div><div class="m-card m-side" data-o="1" style="z-index:2"><img src="images/woomenow/story-3.webp" alt=""></div><div class="m-card m-side" data-o="2" style="z-index:1"><img src="images/woomenow/story-5.webp" alt=""></div>
+        <button type="button" class="m-card m-main" id="story" data-cursor="Tap" aria-label="Next post">
+          <span class="m-bars"><i></i><i></i><i></i><i></i><i></i></span>
+          <img class=on src="images/woomenow/story-1.webp" alt=""><img src="images/woomenow/story-2.webp" alt=""><img src="images/woomenow/story-3.webp" alt=""><img src="images/woomenow/story-4.webp" alt=""><img src="images/woomenow/story-5.webp" alt="">
+        </button>
+        <div class="m-foot">
+          <p>WooMeNow helps couples find a night out through locals they trust.</p>
+          <p>Our job: turn those recommendations into booked tables.</p>
+        </div>
+      </section>
+    </div>
+
+    <!-- ================= THE PROBLEM ================= -->
+    <section class="section c-intro" data-light>
+      <p class="manifesto__text" id="manifesto">Nobody picks a restaurant because an ad told them to. They go because a friend said you have to try this place. WooMeNow is built on that friend. Our job was to get them heard.</p>
+      <dl class="facts">
+        <div><dt>Client</dt><dd>WooMeNow</dd></div>
+        <div><dt>First market</dt><dd>Tampa Bay, Florida</dd></div>
+        <div><dt>Services</dt><dd>Logo and branding, social strategy, content</dd></div>
+        <div><dt>Goal</dt><dd>Fill tables, and sign the first 15 launch partners</dd></div>
+      </dl>
+    </section>
+
+    <!-- ================= THE LOGO ================= -->
+    <section class="b-mark" id="mark">
+      <div class="b-mark__pin">
+        <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="wg1" x1="0" y1="0" x2=".7" y2="1"><stop offset="0" stop-color="#FFDAE8"/><stop offset=".55" stop-color="#FF2CF6"/><stop offset="1" stop-color="#FF00FF"/></linearGradient><linearGradient id="wg2" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00B4FF"/><stop offset=".5" stop-color="#0A6BF0"/><stop offset="1" stop-color="#4F18E4"/></linearGradient><linearGradient id="wg3" x1="0" y1="0" x2="1" y2=".3"><stop offset="0" stop-color="#7E08E6"/><stop offset="1" stop-color="#0032C5"/></linearGradient><linearGradient id="wg4" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FF2CF6"/><stop offset=".5" stop-color="#8A12EE"/><stop offset="1" stop-color="#0A8BF5"/></linearGradient></defs></svg>
+        <div class="b-words">
+          <div class="b-word"><h2><i>W</i>oo</h2><p>The outer line is a W.</p></div><div class="b-word"><h2><i>M</i>e</h2><p>Come in through the top and it turns into an M.</p></div><div class="b-word"><h2><i>N</i>ow</h2><p>Cut corner to corner and there is the N.</p></div>
+          <div class="b-word last"><h2>One butterfly.</h2><p>All three letters, folded into one mark. Two wings, women and men, that only fly together.</p></div>
+        </div>
+        <svg class="b-svg" viewBox="-10 -10 232 218" aria-hidden="true">
+          <path class="b-ghost" d="M0 0L31.8 197L80.2 149L32.2 42.8L168.5 197.6L211.5 0L125 77.8L170.8 157.3Z"/><path class="b-fill" d="M0 0L31.8 197L80.2 149L32.2 42.8L168.5 197.6L211.5 0L125 77.8L170.8 157.3Z" fill="url(#wg4)"/>
+          <path class="b-line" pathLength="1" d="M0 0L31.8 197L104.5 125L168.5 197.6L211.5 0"/>
+          <path class="b-line" pathLength="1" d="M31.8 197L0 0L104.4 96.2L211.5 0L168.5 197.6"/>
+          <path class="b-line" pathLength="1" d="M31.8 197L0 0L168.5 197.6L211.5 0"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- ================= HOW WE GOT THERE ================= -->
+    <section class="b-wall" data-light>
+      <h2 class="h2 reveal">It took a wall<br>of almosts.</h2>
+      <p class="b-wall__p reveal">Every campaign hangs on a name people can spot in half a second. So before a single post, we drew the mark until it held up at the size of a profile picture.</p>
+      <div class="b-pins">
+        <figure class="reveal p1"><img src="images/woomenow/brand-board-a.webp" alt="Early logo ideas, from wordmarks to pencil sketches" loading="lazy"><figcaption>First ideas, pencil included</figcaption></figure>
+        <figure class="reveal p2"><img src="images/woomenow/brand-notebook.webp" alt="The butterfly mark drawn on paper with construction lines" loading="lazy"><figcaption>The one that stayed</figcaption></figure>
+        <figure class="reveal p3"><img src="images/woomenow/brand-board-b.webp" alt="Symbol and name tested together in many arrangements" loading="lazy"><figcaption>Symbol and name, tried every way</figcaption></figure>
+        <figure class="reveal p4"><img src="images/woomenow/brand-board-c.webp" alt="Sixteen lettering tests of the WooMeNow name" loading="lazy"><figcaption>Sixteen ways to write it</figcaption></figure>
+      </div>
+      <div class="b-use">
+        <div class="b-tile b-final"><svg viewBox="80 240 470 445" role="img" aria-label="The final WooMeNow logo"><path d="M85 245L121 417H194L159 343L227 417H273Z" fill="url(#wg1)"/><path d="M541 249L355 417H503Z" fill="url(#wg2)"/><path d="M130 532H242L269 560L157 673Z" fill="#FF00FF"/><path d="M326 532H393L452 585L423 532H479L448 672Z" fill="url(#wg3)"/><image href="images/woomenow/brand-name.png" x="101" y="447.8" width="411.0" height="53.5"/></svg></div>
+        <div class="b-tile "><img src="images/woomenow/brand-card.webp" alt="The logo on a business card" loading="lazy"></div>
+        <div class="b-tile "><img src="images/woomenow/brand-browser.webp" alt="The logo as a browser tab icon" loading="lazy"></div>
+        <div class="b-tile b-icon"><svg viewBox="-10 -10 232 218" aria-hidden="true"><path d="M0 0L31.8 197L80.2 149L32.2 42.8L168.5 197.6L211.5 0L125 77.8L170.8 157.3Z" fill="url(#wg4)"/></svg></div>
+        <div class="b-tile b-banner"><svg viewBox="-10 -10 232 218" aria-hidden="true"><path d="M0 0L31.8 197L80.2 149L32.2 42.8L168.5 197.6L211.5 0L125 77.8L170.8 157.3Z" fill="#fff"/></svg></div>
+        <div class="b-tile "><img src="images/woomenow/brand-tee-white.webp" alt="The logo on a white T-shirt" loading="lazy"></div>
+        <div class="b-tile "><img src="images/woomenow/brand-tee-black.webp" alt="The logo on a black T-shirt" loading="lazy"></div>
+      </div>
+    </section>
+
+    <!-- ================= STARTING POINT ================= -->
+    <section class="m-start">
+      <h2 class="h2 reveal">What we had<br>to work with.</h2>
+      <div class="m-start__row">
+        <div><b>25+</b><p>locals with their own profile and recommendations</p></div>
+        <div><b>9</b><p>places with local coverage: eight states and Washington D.C.</p></div>
+        <div><b>15</b><p>launch partners to sign, starting in Tampa Bay</p></div>
+      </div>
+      <small>Figures from woomenow.com, December 2026.</small>
+    </section>
+
+    <!-- ================= AUDIENCE ================= -->
+    <section class="m-two">
+      <div class="m-who a">
+        <h3>The couple still deciding at six o’clock.</h3>
+        <p>They don’t need more options. They need one good one, from someone who has been.</p>
+        <p><strong>So we say: a local already picked it.</strong></p>
+        <svg viewBox="0 0 640 480" aria-hidden="true"><g transform="translate(215 300) scale(1.5)"><g class="sway" style="animation-delay:-0.00s;animation-duration:5s"><rect x="-27" y="28" width="54" height="80" fill="#D09A72"/><path d="M-30 82C-36 86 -44 84 -82 97C-122 110 -136 150 -142 420L142 420C136 150 122 110 82 97C44 88 36 86 30 82C16 100 -16 100 -30 82Z" fill="#B61C2C" /><path d="M-30 82C-36 86 -44 84 -82 97C-122 110 -136 150 -142 420L142 420C136 150 122 110 82 97C44 88 36 86 30 82C16 100 -16 100 -30 82Z" fill="url(#pDots)" /><path d="M-30 82C-36 86 -44 84 -82 97C-122 110 -136 150 -142 420L142 420C136 150 122 110 82 97C44 88 36 86 30 82C16 100 -16 100 -30 82Z" fill="url(#sd)" /><path d="M-30 82C-36 86 -44 84 -82 97C-122 110 -136 150 -142 420L142 420C136 150 122 110 82 97C44 88 36 86 30 82C16 100 -16 100 -30 82Z" fill="url(#sh)" /><path d="M-50 6C-58 -42 -30 -66 0 -66C30 -66 58 -42 50 6C54 70 74 130 66 196C30 212 -30 212 -66 196C-74 130 -54 70 -50 6Z" fill="#26110E" /><path d="M-13.600000000000001 -48C-34 20 -34 110 -45.900000000000006 186" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity=".12"/><path d="M-5.6000000000000005 -48C-14 20 -14 110 -18.900000000000002 186" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity=".12"/><path d="M4.0 -48C10 20 10 110 13.5 186" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity=".12"/><path d="M12.8 -48C32 20 32 110 43.2 186" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity=".12"/></g></g><g transform="translate(430 285) scale(1.5)"><g class="sway" style="animation-delay:-2.49s;animation-duration:8s"><rect x="-27" y="28" width="54" height="80" fill="#8D5637"/><path d="M-30 82C-36 86 -44 84 -82 97C-122 110 -136 150 -142 420L142 420C136 150 122 110 82 97C44 88 36 86 30 82C16 100 -16 100 -30 82Z" fill="#F6EFE6" /><path d="M-30 82C-36 86 -44 84 -82 97C-122 110 -136 150 -142 420L142 420C136 150 122 110 82 97C44 88 36 86 30 82C16 100 -16 100 -30 82Z" fill="url(#pStripe)" /><path d="M-30 82C-36 86 -44 84 -82 97C-122 110 -136 150 -142 420L142 420C136 150 122 110 82 97C44 88 36 86 30 82C16 100 -16 100 -30 82Z" fill="url(#sd)" /><path d="M-30 82C-36 86 -44 84 -82 97C-122 110 -136 150 -142 420L142 420C136 150 122 110 82 97C44 88 36 86 30 82C16 100 -16 100 -30 82Z" fill="url(#sh)" /><ellipse cx="0" cy="4" rx="46" ry="56" fill="#8D5637" /><ellipse cx="-46" cy="10" rx="9" ry="14" fill="#8D5637" /><ellipse cx="46" cy="10" rx="9" ry="14" fill="#8D5637" /><path d="M-48 8C-56 -40 -30 -66 0 -66C30 -66 56 -40 48 8C42 26 26 32 0 32C-26 32 -42 26 -48 8Z" fill="#1B0F0E" /><path d="M-26 -38C-14 -48 4 -50 18 -44" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity=".13"/></g></g></svg>
+      </div>
+      <div class="m-who b">
+        <h3>The owner who has paid for ads before.</h3>
+        <p>They’ve heard every promise about reach. They want to know who will walk in on a Tuesday.</p>
+        <p><strong>So we say: meet the people who’ll send them.</strong></p>
+        <svg viewBox="0 0 640 480" aria-hidden="true"><g transform="translate(320 270) scale(1.75)"><g class="sway" style="animation-delay:-0.00s;animation-duration:5s"><rect x="-27" y="28" width="54" height="80" fill="#B0744C"/><path d="M-30 82C-36 86 -44 84 -82 97C-122 110 -136 150 -142 420L142 420C136 150 122 110 82 97C44 88 36 86 30 82C16 100 -16 100 -30 82Z" fill="#F6EFE6" /><path d="M-30 82C-36 86 -44 84 -82 97C-122 110 -136 150 -142 420L142 420C136 150 122 110 82 97C44 88 36 86 30 82C16 100 -16 100 -30 82Z" fill="url(#pCheck)" /><path d="M-30 82C-36 86 -44 84 -82 97C-122 110 -136 150 -142 420L142 420C136 150 122 110 82 97C44 88 36 86 30 82C16 100 -16 100 -30 82Z" fill="url(#sd)" /><path d="M-30 82C-36 86 -44 84 -82 97C-122 110 -136 150 -142 420L142 420C136 150 122 110 82 97C44 88 36 86 30 82C16 100 -16 100 -30 82Z" fill="url(#sh)" /><ellipse cx="-46" cy="10" rx="9" ry="14" fill="#B0744C" /><ellipse cx="46" cy="10" rx="9" ry="14" fill="#B0744C" /><path d="M-47 14C-54 -36 -30 -62 0 -62C30 -62 54 -36 47 14C44 40 26 54 0 54C-26 54 -44 40 -47 14Z" fill="#1B0F0E" /><ellipse cx="35.0" cy="-62.0" rx="9.5" ry="9.5" fill="#F0694A" /><ellipse cx="30.3" cy="-46.5" rx="9.5" ry="9.5" fill="#F6EFE6" /><ellipse cx="17.5" cy="-35.2" rx="9.5" ry="9.5" fill="#F6EFE6" /><ellipse cx="0.0" cy="-31.0" rx="9.5" ry="9.5" fill="#F0694A" /><ellipse cx="-17.5" cy="-35.2" rx="9.5" ry="9.5" fill="#F6EFE6" /><ellipse cx="-30.3" cy="-46.5" rx="9.5" ry="9.5" fill="#F6EFE6" /><ellipse cx="-35.0" cy="-62.0" rx="9.5" ry="9.5" fill="#F0694A" /><ellipse cx="-30.3" cy="-77.5" rx="9.5" ry="9.5" fill="#F6EFE6" /><ellipse cx="-17.5" cy="-88.8" rx="9.5" ry="9.5" fill="#F6EFE6" /><ellipse cx="-0.0" cy="-93.0" rx="9.5" ry="9.5" fill="#F0694A" /><ellipse cx="17.5" cy="-88.8" rx="9.5" ry="9.5" fill="#F6EFE6" /><ellipse cx="30.3" cy="-77.5" rx="9.5" ry="9.5" fill="#F6EFE6" /><ellipse cx="0" cy="-64" rx="28" ry="26" fill="#1B0F0E" /><path d="M-14 -72C-4 -82 12 -80 16 -66C18 -56 2 -50 -4 -60" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".18"/><path d="M-26 -38C-14 -48 4 -50 18 -44" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity=".13"/><path d="M-46 24q-4 12 0 20M46 24q4 12 0 20" stroke="#E9A23B" stroke-width="5" stroke-linecap="round"/></g></g></svg>
+      </div>
+    </section>
+
+    <!-- ================= CONTENT ================= -->
+    <section class="m-feed" id="feed" data-light>
+      <div class="m-feed__pin">
+        <div class="m-track" id="track">
+          <div class="m-intro"><h2 class="h2">Five kinds of post. Each has a job.</h2><p>The number is its share of the content plan. The biggest share goes to locals, because that is what makes WooMeNow different.</p></div>
+            <article class="m-post"><img src="images/woomenow/story-1.webp" alt="Sample post: The local’s pick"><div><b>40%</b><h3>The local’s pick</h3><p>Short reels shot at the table by the local who chose it. This is the one that brings in new people.</p><p>Reels, for reach</p></div></article>
+            <article class="m-post"><img src="images/woomenow/story-2.webp" alt="Sample post: The shortlist"><div><b>25%</b><h3>The shortlist</h3><p>Three places for one kind of night. The post people send to each other with “this one?”</p><p>Carousels, for saves</p></div></article>
+            <article class="m-post"><img src="images/woomenow/story-3.webp" alt="Sample post: The question"><div><b>15%</b><h3>The question</h3><p>Couples already argue about where to go. So we let them do it in the poll.</p><p>Stories, for replies</p></div></article>
+            <article class="m-post"><img src="images/woomenow/story-4.webp" alt="Sample post: The whole evening"><div><b>10%</b><h3>The whole evening</h3><p>An afternoon and a dinner, planned in order. All they have to do is turn up.</p><p>Guides, for shares</p></div></article>
+            <article class="m-post"><img src="images/woomenow/story-5.webp" alt="Sample post: The invitation"><div><b>10%</b><h3>The invitation</h3><p>The one post that isn’t for couples. It speaks to the owner who has been watching all the others.</p><p>Partner posts, for sign-ups</p></div></article>
+        </div>
+        <div class="m-prog" aria-hidden="true"><i></i></div>
+      </div>
+    </section>
+
+    <!-- ================= THE WEEK ================= -->
+    <section class="m-week">
+      <div class="m-week__head">
+        <h2 class="h2 reveal">Loudest on Thursday.</h2>
+        <p class="reveal">Weekends get planned before they start. So the week builds up to Thursday and Friday, then lets the couples who went do the talking.</p>
+      </div>
+      <div class="days reveal"><div class="day" style="--h:46;--n:0"><div><strong>Shortlist</strong><span>Carousel for the week ahead</span></div><em>Mon</em></div><div class="day" style="--h:36;--n:1"><div><strong>Poll</strong><span>Story, two choices</span></div><em>Tue</em></div><div class="day" style="--h:68;--n:2"><div><strong>Local’s pick</strong><span>Reel from the table</span></div><em>Wed</em></div><div class="day peak" style="--h:100;--n:3"><div><strong>Local’s pick</strong><span>The big reel, while the weekend is still open</span></div><em>Thu</em></div><div class="day peak" style="--h:84;--n:4"><div><strong>Tonight?</strong><span>Stories for the last-minute crowd</span></div><em>Fri</em></div><div class="day" style="--h:40;--n:5"><div><strong>Reposts</strong><span>Couples who went, in their own words</span></div><em>Sat</em></div><div class="day" style="--h:52;--n:6"><div><strong>Invitation</strong><span>One post for owners</span></div><em>Sun</em></div></div>
+    </section>
+
+    <!-- ================= THE PATH ================= -->
+    <section class="c-read" data-light>
+      <h2 class="h2 reveal">From the scroll<br>to the table.</h2>
+      <div class="c-read__grid">
+        <div class="c-read__pin" style="order:2">
+          <div class="phone-f"><div><img id="readImg" src="images/woomenow/app-restaurant.webp" alt="The restaurant page in the WooMeNow app"></div></div>
+        </div>
+        <div class="c-read__notes" style="order:1">
+            <div class="note" data-at="0"><b>They see it.</b><p>A post lands on a couple who are still deciding. One tap takes them to the place, not a home page.</p><span class="track">We track reach and taps</span></div>
+            <div class="note" data-at="330"><b>They trust it.</b><p>The first thing they find is who recommends it, with a face and a name.</p><span class="track">We track time on the page</span></div>
+            <div class="note" data-at="600"><b>They want it.</b><p>Menu and photos answer the next question before anyone has to ask.</p><span class="track">We track saves and shares</span></div>
+            <div class="note" data-at="1860"><b>They go.</b><p>Parking, seating, whether to book. Nothing left to look up, so the table gets booked.</p><span class="track">We track calls and reservations</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CTA ================= -->
+    <section class="section cta c-next" id="contact">
+      <div class="label">Let's talk</div>
+      <h2 class="cta__title reveal">
+        <a href="mailto:contact@dcycle.design?subject=Sociolok%20enquiry" data-cursor="Say hi">Build your<br>l<span class="globe" aria-hidden="true"><svg viewBox="-75.5 -75.5 151 151" style="color:#D6293B"><use href="#globeShape"/></svg></span>k.</a>
+      </h2>
+      <p class="reveal">Tell us about your brand and where you want to be seen. We'll come back with a plan for your first month.</p>
+      <a href="mailto:contact@dcycle.design?subject=Sociolok%20enquiry" class="btn btn--big" data-magnetic>Book a free strategy call <span class="arrow">→</span></a>
+      <br>
+      <a href="mailto:contact@dcycle.design?subject=Sociolok%20enquiry" class="cta__mail">contact@dcycle.design</a>
+    </section>
+
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <img src="images/logo-white.png" alt="Sociolok">
+        <a class="parent" href="https://dcycle.design" target="_blank" rel="noopener">A product of <b>Dcycle</b><i aria-hidden="true">↗</i></a>
+        <p>Social media and digital marketing for brands that want to be part of the conversation.</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="./#services">Strategy</a></li>
+          <li><a href="./#services">Content</a></li>
+          <li><a href="./#services">Community</a></li>
+          <li><a href="./#services">Paid social</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="./#projects">Projects</a></li>
+          <li><a href="./#process">How we work</a></li>
+          <li><a href="https://dcycle.design">Dcycle</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__wordmark" aria-hidden="true">sociolok</div>
+    <div class="footer__bottom">
+      <span>© <span id="year">2026</span> Sociolok. All rights reserved.</span>
+      <span>Made with care in Ahmedabad</span>
+    </div>
+  </footer>
+  <script src="case-study.js"></script>
+</body>
+</html>
